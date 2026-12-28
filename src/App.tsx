@@ -65,7 +65,7 @@ export const App = (): React.JSX.Element => {
                     href="https://leonfedotov.com/projects/tetris/"
                     target="_blank"
                     rel="noopener"
-                    className="rounded text-xs text-zinc-500 underline underline-offset-2 transition-colors hover:text-zinc-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-400"
+                    className="rounded text-xs text-zinc-400 underline underline-offset-2 transition-colors hover:text-zinc-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-400"
                   >
                     Made by Leon Fedotov
                   </a>
