@@ -119,6 +119,8 @@ export const useTetris = (): Tetris => {
       if (e.metaKey || e.ctrlKey || e.altKey) return
       const current = modeRef.current
       if (e.code === 'Enter') {
+        // On a focused link, Enter opens the link instead.
+        if (e.target instanceof HTMLAnchorElement) return
         e.preventDefault()
         if (current === 'paused') togglePause()
         else if (current !== 'playing' && !e.repeat) start()
